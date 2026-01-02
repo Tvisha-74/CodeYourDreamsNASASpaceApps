@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+  <head>
+      <meta charset = “UTF-8”>
+      <meta name = "description" content = "Capstone Projet">
+      <meta name = "author" content = "E">
+      <meta name = "Keywords" content = "KWK,gender Bias, start up,investment"">
+      <meta name = "viewport" content = width="device-width,initial-scale = 1.0">
+      <link rel = "stylesheet" href = "style.css"/>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+      <link rel = "icon" type="image/logo" href = "img/logohackathon.png"> <!-- icon-->
+      <title>2025 NASA Space Apps Challenge</title>
+    </head>
+    <body>
+                  <section class = "sub-header">
+                    <nav>
+                      <a href = "index.html"><img class = "logo" src = "img/logohackathon.png"></a>
+                        <div class = "nav-links" id = "navLinks">
+                          <i class="fa fa-times" onclick="hideMenu()"></i><!--menu x with click event-->
+                          <ul>
+                            <li><a href = "index.html">HOME </a></li>
+                            <li><a href = "categoryone.html">CROP CULTIVARS</a></li>
+                            <li><a href = "categorytwo.html">SPACE FARMING</a></li>
+                            <li><a href = "categorythree.html">BIOREGENERATIVE LIFE SUPPORTING SYSTEMS</a></li>
+                            <li><a href = "about.html">ABOUT</a></li>
+                            <li><a href = "othersources.html">OTHER</a></li>
+                          </ul>
+                        </div>
+                          <i class="fa fa-bars" onclick="showMenu()"></i> <!--menu bars-->
+                    </nav>
+                  <h1> About Us</h1>
+                </section>
+            <!---about us content--->
+
+            <section class = "data" style = " width:50%;">
+
+                  <h1>About Us</h1>
+
+             <div class = "row">
+
+                  <div class = "colabout"   style = " flex-basis:48%;">  
+                      <h3 style = "color:#FFFF81;"> Kinzie</h3>
+                        <p style = "color:#ffffff;"> I'm an 11th grader at Whitney M. Young. I joined the NASA Space Apps Hackathon to gain exposure to learn more about today's space exploration, meet new people, and practice my coding.
+                        </p>
+                  </div> 
+                  <div class = "colabout"   style = " flex-basis:48%;"> 
+                      <h3 style = "color:#FFFF81;"> Tvisha</h3>
+                        <p style = "color:#ffffff;">I am a junior in high school! I want to be a data analyst in the healthcare field and I joined the NASA Space Apps Hackathon to gain more experience with coding and partake in an interesting challenge.
+                        </p>
+                  </div>
+             </div>
+              <div class = "row">
+                      <div class = "colabout"   style = "flex-basis:48%;">  
+                    <h3 style = "color:#FFFF81;"> Alice</h3>
+                      <p style = "color:#ffffff;">I'm a 9th grader at Alcott College Prep. I joined the NASA Space Apps Hackathon to improve my knowledge and challenge myself.</p>
+                      </div>
+
+                  <div class = "colabout"   style = " flex-basis:48%;">  
+                      <h3 style = "color:#FFFF81;"> Janelle</h3>
+                        <p style = "color:#ffffff;">I'm an 11th grader at King College Prep. I want to be an astrophysicist and I decided to join the NASA Space Apps to see how scientists sort data.
+                        </p>
+
+                  </div>
+              </div>
+
+              <div class = "row">
+                      <div class = "colabout"   style = "flex-basis:48%;">  
+                    <h3 style = "color:#FFFF81;"> Kidus</h3>
+                      <p style = "color:#ffffff;">I'm a dedicated junior at CMSA interested in computer engineering and aerospace with a passion on using skills I build up over time to challenge myself in certain fields.</p>
+                      </div>
+
+                  <div class = "colabout"   style = " flex-basis:48%;">  
+                      <h3 style = "color:#FFFF81;"> Mubarak</h3>
+                        <p style = "color:#ffffff;"> I'm an 11th grader at CMSA, aspiring software engineer. I decided to join to expose myself to others in the fields I'm interested in and challenge myself.
+                        </p>
+
+                  </div>
+              </div>
+            </section>
+<section>
+  <br>
+<h1>
+  Website Links:
+</h1>
+  <div style = " margin:2vh 0 15vh 25%; ">
+  <ul>
+    <li class = "web">
+      <a href = "https://assets.science.nasa.gov/content/dam/science/bps/bps-general/goals/BPS%20Decadal%20Road%20Map.pdf?emrc=68e146e81ca51"  alt = "NASA BIOLOGICAL AND PHYSICAL SCIENCES (BPS) DIVISION: Decadal Science Road Map.">
+        NASA BIOLOGICAL AND PHYSICAL SCIENCES (BPS) DIVISION: Decadal Science Road Map.
+      </a>
+    </li>
+      <li class = "web" >
+        <a href = "https://science.nasa.gov/biological-physical/space-crops/#1-pager" alt = "NASA Space Crops: Boldly Growing Where No One Has Grown Before">NASA Space Crops: Boldly Growing Where No One Has Grown Before.
+
+            </a></li>
+    <!--<li class = "web">
+      <a href = "" alt = ""> </a>
+    </li>-->
+    </ul>
+    </div>
+<!--footer-->
+<section class = "footer">
+      <h4>Support</h4>
+          <div class = "icons">
+            <a href = "https://www.spaceappschallenge.org/2025/challenges/build-a-space-biology-knowledge-engine/" target = "_blank" title = "More Information About the Challenge">
+              <i class="fa fa-external-link fa-1.5" aria-hidden="true"></i>
+          </a>
+            <p></p>
+            <p>2025 NASA Space Hackathon Team</p>
+          </div>
+</section>
+
+
+            <!--java script for toggle menu-->
+            <script>
+                var navLinks = document.getElementById("navLinks");
+
+                function showMenu(){
+                  navLinks.style.right = "0";
+                }
+                function hideMenu(){
+                  navLinks.style.right = "-200px";
+                }
+
+            </script>
+
+                </body>
+              </html>

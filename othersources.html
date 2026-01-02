@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset=“UTF-8”>
+  <meta name="description" content="Capstone Projet">
+  <meta name="author" content="E">
+  <meta name="Keywords" content="KWK,gender Bias, start up,investment"">
+        <meta name = " viewport" content=width="device-width,initial-scale = 1.0">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="icon" type="image/logo" href="img/logohackathon.png"> <!-- icon-->
+  <title>2025 NASA Space Apps Challenge</title>
+</head>
+
+<body>
+  <section class="sub-header">
+    <nav>
+      <a href="index.html"><img class="logo" src="img/logohackathon.png"></a>
+      <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i><!--menu x with click event-->
+        <ul>
+          <li><a href="index.html">HOME </a></li>
+          <li><a href="categoryone.html">CROP CULTIVARS</a></li>
+          <li><a href="categorytwo.html">SPACE FARMING</a></li>
+          <li><a href="categorythree.html">BIOREGENERATIVE LIFE SUPPORT SYSTEMS</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href = "othersources.html">OTHER</a></li>
+        </ul>
+      </div>
+      <i class="fa fa-bars" onclick="showMenu()"></i> <!--menu bars-->
+    </nav>
+  </section>
+  <p></p>
+  
+<section>
+  <div class="other">
+  <h2>For Those Interested In More Indepth Studies Check Out:</h2>
+<ul>
+  <li><a href = "https://osdr.nasa.gov/bio/repo/data/studies/OSD-855" alt = "NASA Space Crops: Boldly Growing Where No One Has Grown Before"> NASA Open Science for Life in Space.</a></li>
+</ul>
+    </div>
+</section>
+  
+  <section>
+  <div class="form">
+    <h2 class="lalala">Ask Us Questions or Give Us Feedback!</h2>
+    <p></p>
+    <form action="/submit_form.php" method="post">
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username">
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email">
+      <p></p>
+      <label for="message">Question or Feedback:</label>
+      <textarea id="message" name="message" rows="5" cols="30"></textarea>
+      <input type="submit" value="Submit">
+
+     <p>
+       
+     </p> 
+      <p>And remember to ask our AI chatbox any questions you have as well!</p>
+    </form>
+    </div>
+  </section>
+  <p></p>
+
+  <!--AI agent-->
+    <script src='https://cdn.jotfor.ms/agent/embedjs/0199b0c5ce9f7199a8a3d720bd40d67c3f64/embed.js'>
+    </script>
+    
+    <!--footer-->
+    <section class="footer">
+      <h4>Support</h4>
+      <div class="icons">
+        <a href="https://www.spaceappschallenge.org/2025/challenges/build-a-space-biology-knowledge-engine/"
+          target="_blank" title="More Information About the Challenge">
+          <i class="fa fa-external-link fa-1.5" aria-hidden="true"></i>
+        </a>
+        <p>2025 NASA Space Hackathon Team</p>
+      </div>
+    </section>
+</body>
